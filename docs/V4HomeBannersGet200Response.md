@@ -1,0 +1,20 @@
+# V4HomeBannersGet200Response
+
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**data** | [**Array&lt;V4HomeBannersGet200ResponseDataInner&gt;**](V4HomeBannersGet200ResponseDataInner.md) |  | [optional] [default to undefined]
+
+## Example
+
+```typescript
+import { V4HomeBannersGet200Response } from './api';
+
+const instance: V4HomeBannersGet200Response = {
+    data,
+};
+```
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
